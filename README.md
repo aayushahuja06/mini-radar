@@ -4,7 +4,7 @@ An Arduino radar that sweeps an ultrasonic sensor from 15° to 165°,
 measures distance at each angle, and shows the closest object on an LCD.
 
 ## How it works
-[2-3 sentences: how does an echo time become a distance, and why divide by 2?]
+_____
 
 ## Parts
 Elegoo Uno R3, HC-SR04 ultrasonic sensor, servo, 1602 LCD,
